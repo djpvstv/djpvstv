@@ -1,4 +1,10 @@
-## Hi there 👋
+## Howdy, I'm DJ 👋
+
+### Check out:
+
+#### Brawl Mart: https://brawlm.art/ 
+#### Combo Mode: https://combomodedevelopment.github.io/WebDoc/
+#### Brawl Back: https://brawlback.gg/
 
 <!--
 **djpvstv/djpvstv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
